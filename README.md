@@ -51,11 +51,11 @@
 
 ## Основные модули проекта
 
-- [src/main.cpp](/home/artem/study/lab1/src/main.cpp) — запуск системы, создание задач FreeRTOS, маршрутизация инференса
+- [src/main.cpp](/home/artem/study/lab1/src/main.cpp) — запуск системы, создание задач FreeRTOS, управление режимами работы устройства
 - [src/ui.cpp](/home/artem/study/lab1/src/ui.cpp) — кнопки, экраны, пользовательский интерфейс
 - [src/mode.cpp](/home/artem/study/lab1/src/mode.cpp) — рисование по сетке и хранение изображения
 - [src/bsp.cpp](/home/artem/study/lab1/src/bsp.cpp) — низкоуровневая работа с SPI, SD и тачскрином
-- [src/neural_network_base.cpp](/home/artem/study/lab1/src/neural_network_base.cpp) — общий runtime для CNN на ESP32
+- [src/neural_network_base.cpp](/home/artem/study/lab1/src/neural_network_base.cpp) — родительский клас CNN
 - [src/shape_network_7x7.cpp](/home/artem/study/lab1/src/shape_network_7x7.cpp) — CNN для фигур
 - [src/digit_network_14x14.cpp](/home/artem/study/lab1/src/digit_network_14x14.cpp) — CNN для цифр
 - [python_model](/home/artem/study/lab1/python_model) — обучение и экспорт моделей
