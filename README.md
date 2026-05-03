@@ -22,11 +22,7 @@
 
 ### Фигуры
 
-Круг:
-
 ![examples](doc/example1.png)
-
-Треугольник:
 
 ![examples](doc/example2.png)
 
